@@ -1,0 +1,18 @@
+
+# Endpoints simulados estilo Swagger
+
+1. POST /usuarios
+   - Descripción: Crea un nuevo usuario
+   - Parámetros: nombre (String), email (String)
+   - Respuesta: 201 Created
+
+2. POST /reservas
+   - Descripción: Crea una nueva reserva
+   - Parámetros: idUsuario (int), fecha (String), hora (String)
+   - Respuesta: 201 Created
+
+3. GET /reservas
+   - Descripción: Lista todas las reservas
+   - Respuesta: 200 OK con lista de reservas
+
+
